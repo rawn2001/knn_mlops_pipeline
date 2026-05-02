@@ -1,0 +1,10 @@
+artifact_location: file:///home/haz3m/knn_mlops_pipeline/mlruns/367777869406353324/models/m-da312a3d01884c548787deb204b4d390/artifacts
+creation_timestamp: 1777754451668
+experiment_id: '367777869406353324'
+last_updated_timestamp: 1777754455168
+model_id: m-da312a3d01884c548787deb204b4d390
+model_type: null
+name: model
+source_run_id: 5fe8222c8466406c95d6edd27ce3b215
+status: 2
+status_message: null

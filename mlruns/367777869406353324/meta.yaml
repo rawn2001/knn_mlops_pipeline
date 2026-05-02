@@ -1,0 +1,8 @@
+artifact_location: file:///home/haz3m/knn_mlops_pipeline/mlruns/367777869406353324
+creation_time: 1777743136413
+experiment_id: '367777869406353324'
+last_update_time: 1777743136413
+lifecycle_stage: active
+name: KNN_Iris_Experiment
+trace_location: null
+workspace: default

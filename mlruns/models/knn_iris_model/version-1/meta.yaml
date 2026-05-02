@@ -1,0 +1,16 @@
+creation_timestamp: 1777743150772
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1777743150772
+model_id: m-379a9ff8dccc488c9b2fb80807f7ce33
+name: knn_iris_model
+run_id: 07d65ceaf2d742cc9aec685ba67989a0
+run_link: null
+source: models:/m-379a9ff8dccc488c9b2fb80807f7ce33
+status: READY
+status_message: null
+storage_location: file:///home/haz3m/knn_mlops_pipeline/mlruns/367777869406353324/models/m-379a9ff8dccc488c9b2fb80807f7ce33/artifacts
+user_id: null
+version: 1
+workspace: default

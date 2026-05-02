@@ -1,0 +1,23 @@
+# Data & ML
+pandas>=2.0.0,<2.3.0
+numpy>=1.24.0,<2.0.0
+scikit-learn>=1.3.0,<1.5.0
+seaborn>=0.12.0,<0.14.0
+matplotlib>=3.7.0,<3.10.0
+joblib>=1.3.0,<1.5.0
+
+# API
+fastapi>=0.100.0,<0.112.0
+uvicorn[standard]>=0.23.0,<0.31.0
+pydantic>=2.0.0,<2.9.0
+
+# MLOps
+mlflow>=2.10.0,<2.15.0
+
+# Quality & Testing
+black>=24.0.0,<25.0.0
+flake8>=7.0.0,<7.2.0
+bandit>=1.7.0,<1.8.0
+pytest>=8.0.0,<8.3.0
+elasticsearch>=8.0.0
+elasticsearch-dsl>=8.0.0

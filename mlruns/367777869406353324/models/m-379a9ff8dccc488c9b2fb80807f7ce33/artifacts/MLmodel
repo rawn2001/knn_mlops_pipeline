@@ -1,0 +1,23 @@
+artifact_path: file:///home/haz3m/knn_mlops_pipeline/mlruns/367777869406353324/models/m-379a9ff8dccc488c9b2fb80807f7ce33/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-379a9ff8dccc488c9b2fb80807f7ce33
+model_size_bytes: 11163
+model_uuid: m-379a9ff8dccc488c9b2fb80807f7ce33
+prompts: null
+run_id: 07d65ceaf2d742cc9aec685ba67989a0
+utc_time_created: '2026-05-02 17:32:21.154758'

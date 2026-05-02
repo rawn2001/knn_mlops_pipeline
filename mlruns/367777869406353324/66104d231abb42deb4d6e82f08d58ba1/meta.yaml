@@ -1,0 +1,14 @@
+artifact_uri: file:///home/haz3m/knn_mlops_pipeline/mlruns/367777869406353324/66104d231abb42deb4d6e82f08d58ba1/artifacts
+end_time: 1777756124978
+entry_point_name: ''
+experiment_id: '367777869406353324'
+lifecycle_stage: active
+run_id: 66104d231abb42deb4d6e82f08d58ba1
+run_name: run_knn_iris_model.pkl
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777756110098
+status: 3
+tags: []
+user_id: haz3m
