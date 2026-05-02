@@ -83,3 +83,19 @@ monitoring-status:
 ci: format lint security test run-all
 	@echo "✅ Pipeline CI terminé."
 	@echo "📊 Voir les résultats : make monitoring-up"
+
+# ============================================
+# GitHub Actions & CI/CD (Local Testing)
+# ============================================
+
+ci-local:
+	@echo "🔄 Running CI pipeline locally..."
+	make format lint security test
+	@echo "✅ Local CI checks passed!"
+
+ci-full: ci-local
+	@echo "🐳 Building Docker image locally..."
+	make docker-build
+	@echo "✅ Full CI/CD pipeline completed locally!"
+
+.PHONY: ci-local ci-full
